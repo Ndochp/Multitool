@@ -123,6 +123,11 @@
 										<CommandName>Form.Command.СтрокаВниз</CommandName>
 										<ExtendedTooltip name="ОтчетЗаДеньСтрокаВнизРасширеннаяПодсказка" id="72"/>
 									</Button>
+									<Button name="ОтчетЗаДеньВставитьСтроку" id="91">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ВставитьСтроку</CommandName>
+										<ExtendedTooltip name="ОтчетЗаДеньВставитьСтрокуРасширеннаяПодсказка" id="92"/>
+									</Button>
 									<Button name="ОтчетЗаДеньСинхронизировать" id="73">
 										<Type>CommandBarButton</Type>
 										<CommandName>Form.Command.Синхронизировать</CommandName>
