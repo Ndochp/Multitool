@@ -534,5 +534,20 @@
 			</ToolTip>
 			<Action>Печать</Action>
 		</Command>
+		<Command name="ВставитьСтроку" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вставить строку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вставить ниже текущей строку нулевой длительности; открытую строку закрыть текущим моментом</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВставитьСтроку</Action>
+		</Command>
 	</Commands>
 </Form>
