@@ -38,6 +38,11 @@
 			<ContextMenu name="ПолеВнешняяЗадачаКонтекстноеМеню" id="17"/>
 			<ExtendedTooltip name="ПолеВнешняяЗадачаРасширеннаяПодсказка" id="18"/>
 		</InputField>
+		<InputField name="ПолеЗакрыт" id="35">
+			<DataPath>Объект.Закрыт</DataPath>
+			<ContextMenu name="ПолеЗакрытКонтекстноеМеню" id="36"/>
+			<ExtendedTooltip name="ПолеЗакрытРасширеннаяПодсказка" id="37"/>
+		</InputField>
 		<Button name="КнопкаЗаполнитьПоЗадаче" id="28">
 			<CommandName>Form.Command.ЗаполнитьПоЗадаче</CommandName>
 			<Title>
