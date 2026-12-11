@@ -70,6 +70,16 @@
 			<DefaultButton>true</DefaultButton>
 			<ExtendedTooltip name="КнопкаОбновитьРасширеннаяПодсказка" id="14"/>
 		</Button>
+		<Button name="КнопкаОбновитьВсеЗагруженные" id="15">
+			<CommandName>Form.Command.ОбновитьВсеЗагруженные</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить все загруженные</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаОбновитьВсеЗагруженныеРасширеннаяПодсказка" id="16"/>
+		</Button>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
@@ -151,6 +161,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ОбновитьЗадачи</Action>
+		</Command>
+		<Command name="ОбновитьВсеЗагруженные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить все загруженные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить все задачи из справочника ГитлабЗадачи: сверка даты изменения в GitLab и дозагрузка изменившихся</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьВсеЗагруженные</Action>
 		</Command>
 	</Commands>
 </Form>
