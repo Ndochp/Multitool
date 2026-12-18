@@ -1,5 +1,6 @@
 # Конфигурация рабочего пространства UNICA (v8-runner).
-# main — основная конфигурация, test — расширение с yaxUnit-тестами.
+# main — основная конфигурация, test — расширение с yaxUnit-тестами,
+# zabiks — расширение интеграции с мониторингом Zabbix.
 format: DESIGNER
 infobases:
   origin:
@@ -11,3 +12,6 @@ source-set:
   - name: test
     type: EXTENSION
     path: tests/cfe/test
+  - name: zabiks
+    type: EXTENSION
+    path: src/cfe/ЗаббиксМониторинг
