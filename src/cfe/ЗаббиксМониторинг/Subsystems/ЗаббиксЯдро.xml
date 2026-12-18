@@ -17,6 +17,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксТокенAPI</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксХостИлиГруппа</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксКлючPull</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ЗаббиксЯдро</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

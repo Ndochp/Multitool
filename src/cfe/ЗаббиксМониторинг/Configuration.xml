@@ -65,6 +65,7 @@
 			<Language>Русский</Language>
 			<Subsystem>ЗаббиксДетальнаяЧасть</Subsystem>
 			<Subsystem>ЗаббиксЯдро</Subsystem>
+			<CommonModule>ЗаббиксЯдро</CommonModule>
 			<Constant>ЗаббиксАдресСервера</Constant>
 			<Constant>ЗаббиксКлючPull</Constant>
 			<Constant>ЗаббиксТокенAPI</Constant>
