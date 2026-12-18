@@ -70,7 +70,6 @@
 			<HTTPService>ЗаббиксHTTP</HTTPService>
 			<ScheduledJob>ЗаббиксОбновлениеДетальныхМетрик</ScheduledJob>
 			<ScheduledJob>ЗаббиксОтправкаМетрик</ScheduledJob>
-			<Constant>ЗаббиксАдресСервера</Constant>
 			<Constant>ЗаббиксКлючPull</Constant>
 			<Constant>ЗаббиксТокенAPI</Constant>
 			<Constant>ЗаббиксХостИлиГруппа</Constant>

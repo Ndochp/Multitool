@@ -13,7 +13,6 @@
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЗаббиксМетрики</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЗаббиксЗначенияМетрик</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксАдресСервера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксТокенAPI</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксХостИлиГруппа</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ЗаббиксКлючPull</xr:Item>
