@@ -71,7 +71,6 @@
 			<ScheduledJob>ЗаббиксОбновлениеДетальныхМетрик</ScheduledJob>
 			<ScheduledJob>ЗаббиксОтправкаМетрик</ScheduledJob>
 			<Constant>ЗаббиксКлючPull</Constant>
-			<Constant>ЗаббиксТокенAPI</Constant>
 			<Constant>ЗаббиксХостИлиГруппа</Constant>
 			<Catalog>ЗаббиксМетрики</Catalog>
 			<InformationRegister>ЗаббиксЗначенияМетрик</InformationRegister>
