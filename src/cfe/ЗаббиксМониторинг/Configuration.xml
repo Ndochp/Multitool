@@ -70,7 +70,6 @@
 			<HTTPService>ЗаббиксHTTP</HTTPService>
 			<ScheduledJob>ЗаббиксОбновлениеДетальныхМетрик</ScheduledJob>
 			<ScheduledJob>ЗаббиксОтправкаМетрик</ScheduledJob>
-			<Constant>ЗаббиксКлючPull</Constant>
 			<Catalog>ЗаббиксМетрики</Catalog>
 			<InformationRegister>ЗаббиксЗначенияМетрик</InformationRegister>
 		</ChildObjects>
