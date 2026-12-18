@@ -67,6 +67,7 @@
 			<Subsystem>ЗаббиксЯдро</Subsystem>
 			<CommonModule>ЗаббиксЯдро</CommonModule>
 			<HTTPService>ЗаббиксHTTP</HTTPService>
+			<ScheduledJob>ЗаббиксОтправкаМетрик</ScheduledJob>
 			<Constant>ЗаббиксАдресСервера</Constant>
 			<Constant>ЗаббиксКлючPull</Constant>
 			<Constant>ЗаббиксТокенAPI</Constant>
