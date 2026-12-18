@@ -65,8 +65,10 @@
 			<Language>Русский</Language>
 			<Subsystem>ЗаббиксДетальнаяЧасть</Subsystem>
 			<Subsystem>ЗаббиксЯдро</Subsystem>
+			<CommonModule>ЗаббиксДетальныеМетрики</CommonModule>
 			<CommonModule>ЗаббиксЯдро</CommonModule>
 			<HTTPService>ЗаббиксHTTP</HTTPService>
+			<ScheduledJob>ЗаббиксОбновлениеДетальныхМетрик</ScheduledJob>
 			<ScheduledJob>ЗаббиксОтправкаМетрик</ScheduledJob>
 			<Constant>ЗаббиксАдресСервера</Constant>
 			<Constant>ЗаббиксКлючPull</Constant>
